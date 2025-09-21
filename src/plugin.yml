@@ -1,0 +1,18 @@
+name: Core
+main: info.techwizmatt.ServerCore.Main
+version: 4.0
+author: Techwizmatt
+description: This is the Core to the Server. It Includes APIs and Important Features.
+commands:
+    wtp:
+    reloadall:
+    settings:
+    ping:
+    d:
+    disguise:
+    undisguise:
+    ud:
+    sj:
+    silentjoin:
+    reloadnpcs:
+    statnpc:
